@@ -5,7 +5,7 @@ If you're a complete beginner, then this is the guide for you!
    - What about Visual Studio Code? Visual Studio is not the same as Visual Studio Code. Don't use Visual Studio Code for C/C++ development unless you're an expert. If you're reading this page, that's not you. 
 2. Choose the latest Visual Studio version. When you are prompted to install additional modules, select the _Desktop Development in C++_ module. 
 3. Hit install and wait for it to finish.
-4. Open Visual Studio. After completing the setup, you'll see a window that looks like this:
+4. Open Visual Studio. After completing the first-launch setup, you'll see a window that looks like this:
   - <img width=540 src="https://github.com/Ravbug/sdl3-sample/assets/22283943/ecce5e87-b04b-42b9-a531-c3a80b6de554">
 5. Press _Clone a Repository_. Paste `https://github.com/Ravbug/sdl3-sample` into the _Repository Location_ field. Then press Open
 6. Select _Folder View_ in the Solution Explorer - Views panel
