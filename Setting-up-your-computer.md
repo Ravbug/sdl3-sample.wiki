@@ -1,0 +1,44 @@
+If you're a complete beginner, then this is the guide for you!
+
+# I'm on Windows
+1. Download the _Visual Studio Community Edition_ installer from [visualstudio.microsoft.com/vs/](https://visualstudio.microsoft.com/vs/) and run it.
+   - What about Visual Studio Code? Visual Studio is not the same as Visual Studio Code. Don't use Visual Studio Code for C/C++ development unless you're an expert. If you're reading this page, that's not you. 
+2. 
+
+
+# I'm on Mac
+1. Install [Xcode](https://apps.apple.com/us/app/xcode/id497799835?mt=12) via the App Store. 
+2. Wait for Xcode to finish installing.
+3. Download CMake from [cmake.org/download](https://cmake.org/download/). Find "Latest Release", then find "Binary Distributions" and find the link labeled "macOS 10.13 or later."
+4. Open the downloaded `.dmg` file, and drag CMake to the Applications folder.  
+5. Use Spotlight (cmd+Space) to open Terminal. You'll see a window that looks like this: <img width="682" alt="terminal" src="https://github.com/Ravbug/sdl3-sample/assets/22283943/1321d401-e5eb-495a-a5b6-e77a4fb09f6c">
+6. The terminal window is currently at your Home folder. If you type `ls` and hit enter, you'll see your Documents, Desktop, Downloads, and other folders listed there. Type `cd ~/Downloads` and hit enter. The terminal is now in your Downloads folder. 
+7. We're now going to download the code for this repository. In the terminal window, run `git clone https://github.com/Ravbug/sdl3-sample --recurse-submodules --depth=1`
+   - What did this do? It told `git` to download the code for the sample, as well as the code for SDL (`--recurse-submodules`) and to not download the entire change history (`--depth=1`). 
+8. We're done with the terminal now, so you can close it. 
+9. Open CMake. You'll see a window that looks like this: 
+   - <img width="787" alt="image" src="https://github.com/Ravbug/sdl3-sample/assets/22283943/9e90ead1-ac33-4068-9e6f-43755aa8f18a">
+10. Click the `Browse Source` button and select the `sdl3-sample` folder. It'll be in your Downloads folder if you followed along with the earlier steps. 
+11. Click the `Browse Build` folder. Make a new empty folder somewhere using the `New Folder` button in the Open dialog, then press `Open`.
+12. Press the `Generate` button at the bottom of the CMake window. Choose the Xcode generator. Leave the other settings to their defaults. 
+   - <img width="347" alt="image" src="https://github.com/Ravbug/sdl3-sample/assets/22283943/10747f40-bcb1-4c58-a074-1e790f1d710e">
+13. Wait for this to complete. It can take around 5-10 minutes. You'll see some logging appear in the blank area at the bottom of the CMake window. When it completes, you'll see some red text appear in the CMake window. This is OK. 
+   - What is this doing? CMake is creating an Xcode project file for you. 
+14. Press the `Open Project` button at the bottom of the CMake window. This will launch Xcode on the generated project file. 
+15. Press the Run button. Xcode will build SDL and the example code, then launch it. If all goes well, you should see a rainbow window! 
+   - <img width="464" alt="image" src="https://github.com/Ravbug/sdl3-sample/assets/22283943/53f41555-4cf1-45d4-ad93-0db418fae35c">
+16. Start modifying this sample (`main.cpp`) to add your own things to it. If you add additional `.cpp` or `.h` files, You'll need to press `Generate` in the CMake window again so that CMake adds them to the Xcode project. 
+
+
+# I'm on Linux
+Because you're on Linux, this section will be shorter than the others as familiarity with a terminal, compilers, git, and package managers is expected. If you don't know any of the terms I just mentioned, then please learn about those first. 
+1. Open your favorite terminal and use your package manager to install:
+    - clang or gcc
+    - cmake
+    - git
+    - X11 development libraries (if you use X11)
+    - Wayland development libraries (if you use Wayland)
+2. `cd` to where you want your 
+
+ 
+
