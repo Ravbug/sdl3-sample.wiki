@@ -31,14 +31,23 @@ If you're a complete beginner, then this is the guide for you!
 
 
 # I'm on Linux
-Because you're on Linux, this section will be shorter than the others as familiarity with a terminal, compilers, git, and package managers is expected. If you don't know any of the terms I just mentioned, then please learn about those first. 
+Because you're on Linux, this section will be shorter than the others as familiarity with a terminal, git, and package managers is expected. If you don't know any of the terms I just mentioned, then please learn about those first. 
 1. Open your favorite terminal and use your package manager to install:
     - clang or gcc
     - cmake
     - git
     - X11 development libraries (if you use X11)
     - Wayland development libraries (if you use Wayland)
-2. `cd` to where you want your 
+    - ALSA, Pulse, or JACK development libraries (for sound output)
+    - OpenGL development libraries (for hardware accelerated rendering)
+2. `cd` to where you want the sample to download
+3. `git clone https://github.com/Ravbug/sdl3-sample --recurse-submodules --depth=1`
+4. `cd sdl3-sample`
+5. `cmake -S . -B build`
+   - CMake will generate a Makefile by default. If you want to generate a Ninja file instead, add `-G Ninja` to the command. You will also need to install Ninja via your package manager. 
+6. Wait for CMake to finish generating a Makefile inside the `build` subfolder
+7. `cmake --build build --parallel --target sdl-min`
+8. If all goes well, you'll have a runnable executable inside `build`. If you run it, you should see a rainbow window appear. 
 
  
 
