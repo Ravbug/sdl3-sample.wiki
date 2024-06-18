@@ -3,8 +3,8 @@ If you're a complete beginner, then this is the guide for you!
 # I'm on Windows
 1. Download the _Visual Studio Community Edition_ installer from [visualstudio.microsoft.com/vs/](https://visualstudio.microsoft.com/vs/) and run it.
    - What about Visual Studio Code? Visual Studio is not the same as Visual Studio Code. Don't use Visual Studio Code for C/C++ development unless you're an expert. If you're reading this page, that's not you. 
-2. 
-
+2. Choose the latest Visual Studio version. When you are prompted to install additional modules, select the _Desktop Development in C++_ module. 
+3. Hit install and wait for it to finish.
 
 # I'm on Mac
 1. Install [Xcode](https://apps.apple.com/us/app/xcode/id497799835?mt=12) via the App Store. 
