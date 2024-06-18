@@ -5,6 +5,19 @@ If you're a complete beginner, then this is the guide for you!
    - What about Visual Studio Code? Visual Studio is not the same as Visual Studio Code. Don't use Visual Studio Code for C/C++ development unless you're an expert. If you're reading this page, that's not you. 
 2. Choose the latest Visual Studio version. When you are prompted to install additional modules, select the _Desktop Development in C++_ module. 
 3. Hit install and wait for it to finish.
+4. Open Visual Studio. After completing the setup, you'll see a window that looks like this:
+  - <img width=540 src="https://github.com/Ravbug/sdl3-sample/assets/22283943/ecce5e87-b04b-42b9-a531-c3a80b6de554">
+5. Press _Clone a Repository_. Paste `https://github.com/Ravbug/sdl3-sample` into the _Repository Location_ field. Then press Open
+6. Select _Folder View_ in the Solution Explorer - Views panel
+  - ![image](https://github.com/Ravbug/sdl3-sample/assets/22283943/bf589a63-5751-4511-9228-a9a291567792)
+7. Select _sdl-min.exe (Debug\sdl-min.exe)_ in the dropdown under the green run button. 
+![image](https://github.com/Ravbug/sdl3-sample/assets/22283943/c03e5d91-c4a6-4c3d-a114-d3a3dcfb88a1)
+8. Press the green triangle button to build and run. If all goes well, you'll see an animating rainbow window! 
+  - ![image](https://github.com/Ravbug/sdl3-sample/assets/22283943/f4cd2bc7-aaac-43d1-ba37-31ed2511b0ff)
+9. To modify the sample, find the `main.cpp` file in the Solution explorer. 
+  - ![image](https://github.com/Ravbug/sdl3-sample/assets/22283943/bb095448-eb67-42a5-b665-04f9124e133c)
+
+
 
 # I'm on Mac
 1. Install [Xcode](https://apps.apple.com/us/app/xcode/id497799835?mt=12) via the App Store. 
