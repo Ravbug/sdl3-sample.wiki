@@ -12,8 +12,8 @@ If you're a complete beginner, then this is the guide for you!
   - ![image](https://github.com/Ravbug/sdl3-sample/assets/22283943/bf589a63-5751-4511-9228-a9a291567792)
 7. Select _sdl-min.exe (Debug\sdl-min.exe)_ in the dropdown under the green run button. 
 ![image](https://github.com/Ravbug/sdl3-sample/assets/22283943/c03e5d91-c4a6-4c3d-a114-d3a3dcfb88a1)
-8. Press the green triangle button to build and run. If all goes well, you'll see an animating rainbow window! 
-  - ![image](https://github.com/Ravbug/sdl3-sample/assets/22283943/f4cd2bc7-aaac-43d1-ba37-31ed2511b0ff)
+8. Press the green triangle button to build and run. If all goes well, you'll see this! 
+  - ![image](https://github.com/user-attachments/assets/30e27eb0-85d6-4dad-9c78-4efb1f41c245)
 9. To modify the sample, find the `main.cpp` file in the Solution explorer. 
   - ![image](https://github.com/Ravbug/sdl3-sample/assets/22283943/bb095448-eb67-42a5-b665-04f9124e133c)
 
