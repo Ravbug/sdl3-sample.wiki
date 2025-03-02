@@ -38,8 +38,9 @@ If you're a complete beginner, then this is the guide for you!
 13. Wait for this to complete. It can take around 5-10 minutes. You'll see some logging appear in the blank area at the bottom of the CMake window. When it completes, you'll see some red text appear in the CMake window. This is OK. 
    - What is this doing? CMake is creating an Xcode project file for you. 
 14. Press the `Open Project` button at the bottom of the CMake window. This will launch Xcode on the generated project file. 
-15. Press the Run button. Xcode will build SDL and the example code, then launch it. If all goes well, you should see a rainbow window! 
-   - <img width="464" alt="image" src="https://github.com/Ravbug/sdl3-sample/assets/22283943/53f41555-4cf1-45d4-ad93-0db418fae35c">
+15. Press the Run button. Xcode will build SDL and the example code, then launch it. If all goes well, you should see this! 
+   <img width="512" alt="image" src="https://github.com/user-attachments/assets/a2740ed8-ffaf-4239-8cc6-1e71e30847fc" />
+
 16. Start modifying this sample (`main.cpp`) to add your own things to it. If you add additional `.cpp` or `.h` files, You'll need to press `Generate` in the CMake window again so that CMake adds them to the Xcode project. 
 
 
