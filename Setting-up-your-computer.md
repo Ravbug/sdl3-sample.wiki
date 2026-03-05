@@ -62,6 +62,7 @@ Because you're on Linux, this section will be shorter than the others as familia
 6. Wait for CMake to finish generating a Makefile inside the `build` subfolder
 7. `cmake --build build --parallel --target sdl-min`
 8. If all goes well, you'll have a runnable executable inside `build`. If you run it, you should see a rainbow window appear. 
+9. Start modifying this sample (edit `main.cpp` in the `sdl3-sample` folder) to add your own things to it.
 
 # I'm on Windows and I want to use MinGW
 Unless you have a specific need, we highly recommend not using MinGW. Windows users should instead follow the Windows guide at the top of this page. However, if you *must* use MinGW, follow the steps below:
@@ -75,3 +76,4 @@ Unless you have a specific need, we highly recommend not using MinGW. Windows us
 7. Compile the project: `cmake --build build`
 8. Move your terminal into the folder containing the exe: `cd build`
 9. Run the program! `./sdl-min.exe`
+10. Start modifying this sample (edit `main.cpp` in the `sdl3-sample` folder) to add your own things to it. Then re-run steps 7-9 to re-run and see the results of your changes. 
