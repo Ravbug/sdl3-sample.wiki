@@ -63,5 +63,15 @@ Because you're on Linux, this section will be shorter than the others as familia
 7. `cmake --build build --parallel --target sdl-min`
 8. If all goes well, you'll have a runnable executable inside `build`. If you run it, you should see a rainbow window appear. 
 
- 
+# I'm on Windows and I want to use MinGW
+Unless you have a specific need, we highly recommend not using MinGW. Windows users should instead follow the Windows guide at the top of this page. However, if you *must* use MinGW, follow the steps below:
 
+1. Install MSYS2 from https://www.msys2.org/. This is the most pain-free distribution of MinGW and the easiest to get working. 
+2. Open the MSYS2 UCRT64 terminal. You can find this by searching for "MSYS2 UCRT64" in your Windows start menu. <img width="552" height="452" alt="image" src="https://github.com/user-attachments/assets/e61dabd4-b3a0-4b28-80ef-f2ba26658567"/>
+3. Execute the following command in your MSYS2 UCRT64 terminal to install the compiler, CMake, Ninja, and git. `pacman -S mingw-win64-ucrt-x86_64-gcc mingw-w64-ucrt-x66_64-ninja mingw-w64-ucrt-x86_64-cmake git`
+4. Clone the repository with this command: `git clone https://github.com/Ravbug/sdl3-sample --depth=1 --recurse-submodules`
+5. Move your terminal into the root folder of the repository: `cd sdl3-sample`
+6. Configure the CMake build system into a folder named "build": `cmake -S . -B build`
+7. Compile the project: `cmake --build build`
+8. Move your terminal into the folder containing the exe: `cd build`
+9. Run the program! `./sdl-min.exe`
